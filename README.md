@@ -9,8 +9,8 @@
 - ✨ Welcome to [my blog](https://ocean-jh.github.io/)
 - 📫 Feel free to [reach me out! ✉️](jianghai001@e.ntu.edu.sg)
 
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ocean-JH&theme=github)
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ocean-JH&theme=github)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 <!---
